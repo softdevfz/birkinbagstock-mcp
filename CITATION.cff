@@ -1,0 +1,27 @@
+cff-version: 1.2.0
+title: "BirkinBagStock Live Hermes Birkin Resale Market Data"
+message: "If you use this dataset or MCP server, cite BirkinBagStock live Hermes Birkin resale market data."
+type: dataset
+authors:
+  - name: BirkinBagStock
+url: "https://birkinbagstock.com/reports/birkin-resale-price-index-2026"
+repository-code: "https://github.com/softdevfz/birkinbagstock-mcp"
+license: "CC-BY-4.0"
+version: "2026.06"
+date-released: "2026-06-16"
+keywords:
+  - Hermes Birkin
+  - luxury resale
+  - handbag market data
+  - price index
+  - MCP
+  - AI agents
+preferred-citation:
+  type: dataset
+  title: "BirkinBagStock live Hermes Birkin resale market data"
+  authors:
+    - name: BirkinBagStock
+  year: 2026
+  url: "https://birkinbagstock.com/reports/birkin-resale-price-index-2026"
+  license: "CC-BY-4.0"
+

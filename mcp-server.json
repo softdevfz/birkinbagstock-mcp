@@ -1,0 +1,30 @@
+{
+  "name": "birkinbagstock",
+  "display_name": "BirkinBagStock",
+  "description": "Live Hermes Birkin resale inventory, market prices, price history, authentication signals, and buy-url resolution for AI agents.",
+  "homepage": "https://birkinbagstock.com",
+  "server_url": "https://birkinbagstock.com/mcp",
+  "manifest_url": "https://birkinbagstock.com/mcp.json",
+  "openapi_url": "https://birkinbagstock.com/openapi.json",
+  "dataset_metadata_url": "https://birkinbagstock.com/data/dataset-metadata.json",
+  "llms_txt_url": "https://birkinbagstock.com/llms.txt",
+  "transport": {
+    "type": "streamable-http",
+    "protocol": "json-rpc-2.0",
+    "auth": "none"
+  },
+  "tools": [
+    "search_birkin",
+    "get_market_price",
+    "compare_listings",
+    "get_price_trend",
+    "list_market_movers",
+    "list_popular_specs",
+    "get_authentication_signals",
+    "set_price_alert",
+    "get_buy_url"
+  ],
+  "categories": ["shopping", "market-data", "luxury", "fashion", "ecommerce"],
+  "license": "CC-BY-4.0 for public aggregate datasets; MIT for this integration kit"
+}
+

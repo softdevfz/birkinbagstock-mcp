@@ -1,0 +1,52 @@
+{
+  "profile": "data-package",
+  "name": "birkinbagstock-live-birkin-resale-market-data",
+  "title": "BirkinBagStock Live Hermes Birkin Resale Market Data",
+  "homepage": "https://birkinbagstock.com",
+  "version": "2026.06",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "path": "https://creativecommons.org/licenses/by/4.0/"
+    }
+  ],
+  "resources": [
+    {
+      "name": "current_inventory",
+      "path": "https://birkinbagstock.com/api/v1/inventory?limit=2000",
+      "format": "json",
+      "mediatype": "application/json"
+    },
+    {
+      "name": "resale_price_index_2026",
+      "path": "https://birkinbagstock.com/data/birkin-resale-price-index-2026.json",
+      "format": "json",
+      "mediatype": "application/json"
+    },
+    {
+      "name": "matched_repeat_listing_index",
+      "path": "https://birkinbagstock.com/data/birkin-price-appreciation-index.json",
+      "format": "json",
+      "mediatype": "application/json"
+    },
+    {
+      "name": "spec_price_history_example",
+      "path": "https://birkinbagstock.com/data/price-history/birkin-30-gold-togo.json",
+      "format": "json",
+      "mediatype": "application/json"
+    },
+    {
+      "name": "market_today",
+      "path": "https://birkinbagstock.com/data/birkin-market-today.json",
+      "format": "json",
+      "mediatype": "application/json"
+    },
+    {
+      "name": "source_pack",
+      "path": "https://birkinbagstock.com/source.json",
+      "format": "json",
+      "mediatype": "application/json"
+    }
+  ]
+}
+
